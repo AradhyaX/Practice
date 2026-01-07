@@ -10,8 +10,8 @@ function checkTriangleType(a, b, c) {
   }
 }
 
-checkTriangleType(5, 5, 5); // Equilateral
-checkTriangleType(5, 5, 8); // Isosceles (a==b)
-checkTriangleType(5, 8, 8); // Isosceles (b==c)
-checkTriangleType(5, 8, 5); // Isosceles (c==a) - This was the one failing before!
-checkTriangleType(3, 4, 5); // Scalene
+checkTriangleType(5, 5, 5);
+checkTriangleType(5, 5, 8);
+checkTriangleType(5, 8, 8);
+checkTriangleType(5, 8, 5);
+checkTriangleType(3, 4, 5);
