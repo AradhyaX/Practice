@@ -1,13 +1,17 @@
-function checkTriangleType(side1, side2, side3) {
-  if (side1 === side2 && side2 === side3) {
+function checkTriangleType(a, b, c) {
+  if (a === b && b === c) {
     console.log("Equilateral Triangle");
-  } else if (side1 === side2 || side2 === side3 || side1 === side3) {
+  }
+  else if (a === b | b === c | c === a) {
     console.log("Isosceles Triangle");
-  } else {
+  }
+  else {
     console.log("Scalene Triangle");
   }
 }
 
-checkTriangleType(5, 5, 5);
-checkTriangleType(5, 5, 8);
-checkTriangleType(3, 4, 5);
+checkTriangleType(5, 5, 5); // Equilateral
+checkTriangleType(5, 5, 8); // Isosceles (a==b)
+checkTriangleType(5, 8, 8); // Isosceles (b==c)
+checkTriangleType(5, 8, 5); // Isosceles (c==a) - This was the one failing before!
+checkTriangleType(3, 4, 5); // Scalene

@@ -1,30 +1,28 @@
 function calculator(a, b, operator) {
-  let result;
   switch (operator) {
     case '+':
-      result = a + b;
+      // Sir said you can write console.log(a+b)
+      // You have to write it INSIDE the case for each operator
+      console.log(a + b);
       break;
     case '-':
-      result = a - b;
+      // For minus, you write a different console.log
+      console.log(a - b);
       break;
     case '*':
-      result = a * b;
+      console.log(a * b);
       break;
     case '/':
-      if (b !== 0) {
-        result = a / b;
-      } else {
-        console.log("Cannot divide by zero");
-        return;
-      }
+      console.log(a / b);
       break;
     default:
       console.log("Invalid operator");
-      return;
   }
-  console.log(`${a} ${operator} ${b} = ${result}`);
 }
 
+// Example usage
+console.log("Addition:");
 calculator(10, 5, '+');
-calculator(10, 5, '/');
-calculator(10, 0, '/');
+
+console.log("Subtraction:");
+calculator(10, 5, '-'); 
